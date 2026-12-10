@@ -31,6 +31,7 @@ use advanced_testcase;
 use context_course;
 use stdClass;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\CoversNothing;
 
 /**
  * Coursecompleted enrolment plugin other tests.
@@ -92,7 +93,7 @@ final class other_test extends advanced_testcase {
     /**
      * Test install and uninstall.
      */
-    #[CoversNothing()]
+    #[CoversNothing]
     public function test_install_uninstall(): void {
         global $CFG;
         include($CFG->dirroot . '/enrol/coursecompleted/db/install.php');
